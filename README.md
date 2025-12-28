@@ -1,5 +1,5 @@
 # 💫 About Me:
-B.Tech graduate in Artificial Intelligence and Data Science and Aspiring Software Engineer with hands-on experience in Python, SQL, Machine Learning and Data Analysis,<br>focused on developing practical solutions and converting raw information into actionable insights.
+B.Tech graduate in Artificial Intelligence and Data Science and Aspiring Software Engineer with hands-on experience in Python, SQL, Machine Learning and Data Analysis, focused on developing practical solutions and converting raw information into actionable insights.
 
 
 ## 🌐 Socials:
